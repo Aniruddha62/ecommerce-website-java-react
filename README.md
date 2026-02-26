@@ -61,16 +61,6 @@ All operations are connected to MySQL using JDBC.
 
 ---
 
-## 🛠 Installation & Setup
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/your-username/ecommerce-website-java-react.git
-cd ecommerce-website-java-react
-
----
-
 ## Author
 
 ANIRUDDHA BHATTACHARYYA
