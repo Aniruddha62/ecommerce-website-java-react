@@ -4,8 +4,6 @@ This is a full-stack E-Commerce web application built using React for the fronte
 
 The project demonstrates client-server architecture, REST-style API integration, and complete CRUD functionality for managing products.
 
----
-
 ## 🚀 Tech Stack
 
 - React.js  
@@ -17,8 +15,6 @@ The project demonstrates client-server architecture, REST-style API integration,
 - CSS3  
 - Apache Tomcat  
 
----
-
 ## ✨ Features
 
 - Product listing page  
@@ -29,8 +25,6 @@ The project demonstrates client-server architecture, REST-style API integration,
 - REST-style API communication  
 - JSON-based request & response handling  
 - Component-based frontend structure  
-
----
 
 ## 📁 Project Structure
 
@@ -48,8 +42,6 @@ The project demonstrates client-server architecture, REST-style API integration,
 - API integration using Axios  
 - Dynamic UI rendering  
 
----
-
 ## 🔄 CRUD Operations
 
 - **Create** → Add new product  
@@ -59,10 +51,6 @@ The project demonstrates client-server architecture, REST-style API integration,
 
 All operations are connected to MySQL using JDBC.
 
----
+## 👨‍💻 Author
 
-## Author
-
-ANIRUDDHA BHATTACHARYYA
-
-This project was built to practice full-stack development and understand backend-frontend integration using Java and React.
+**ANIRUDDHA BHATTACHARYYA**
